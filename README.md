@@ -17,6 +17,8 @@ This Power BI dashboard provides a comprehensive analysis of Nestle's sales data
 2. **Product Success:** Smarties Pop-Up and Nestle Fab are the flagship products, contributing significantly to the 1.5M+ sales bracket.
 3. **Sales Spikes:** The trend analysis shows a massive surge in the sum of price/sales during late 2013 and late 2014, indicating strong Q4 seasonal performance.
 4. **Pricing Consistency:** With an average price of 301.28, the dashboard helps monitor price stability across different regions.
+   
+## Tool : ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 ## 🚀 How to Explore
 1. Download the `.pbix` file from this repository.
